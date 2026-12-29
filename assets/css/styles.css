@@ -1,0 +1,32 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f1f1f;
+  background: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.site-header,
+.site-footer {
+  padding: 1rem 1.5rem;
+}
+
+.site-name {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main {
+  padding: 3rem 1.5rem;
+}
