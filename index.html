@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" class="intro-pending">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
-    <meta name="description" content="MAHOOR TONIC">
+    <meta name="description" content="ترکیبی از عصاره‌های گیاهی ارزشمند؛ MAHOOR TONIC">
     <meta property="og:type" content="website">
     <meta property="og:title" content="MAHOOR TONIC | ماهور">
     <meta property="og:url" content="https://aliddadashi.github.io/MAHOOR-TONIC/">
@@ -15,31 +15,118 @@
     <script src="assets/js/main.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#gallery">رفتن به گالری</a>
+    <div class="intro-screen" aria-label="MAHOOR TONIC" role="status">
+      <img src="assets/IMG-20261229-WA0001.jpg" alt="MAHOOR TONIC" width="997" height="996">
+    </div>
+
+    <a class="skip-link" href="#product-gallery" data-i18n="skip">رفتن به محتوای اصلی</a>
     <header class="site-header">
-      <a class="brand" href="#gallery" aria-label="ماهور تونیک، صفحه اصلی">
-        <img class="brand-logo" src="assets/IMG-20261229-WA0001.jpg" alt="لوگوی ماهور" width="997" height="996">
+      <a class="brand" href="#product-gallery" aria-label="MAHOOR TONIC">
+        <img class="brand-logo" src="assets/IMG-20261229-WA0001.jpg" alt="لوگوی ماهور" width="997" height="996" data-i18n-alt="logo">
       </a>
+      <details class="settings">
+        <summary aria-label="تنظیمات زبان" data-i18n-aria="settings">⚙</summary>
+        <div class="settings-menu">
+          <label for="language-select" data-i18n="language">زبان</label>
+          <select id="language-select" aria-label="زبان">
+            <option value="fa">فارسی</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </details>
     </header>
-    <main id="gallery" class="gallery" aria-label="گالری ماهور">
-      <button class="gallery-item" type="button" aria-label="نمایش تصویر محصول ماهور">
-        <img src="assets/IMG-20261229-WA0002.jpg" alt="تونیک مو ماهور در بسته‌بندی" width="1080" height="810" fetchpriority="high">
-      </button>
-      <button class="gallery-item" type="button" aria-label="نمایش تصویر محصول ماهور">
-        <img src="assets/IMG-20261229-WA0003.jpg" alt="نمای نزدیک از بطری تونیک مو ماهور" width="810" height="1080" fetchpriority="high">
-      </button>
-      <button class="gallery-item" type="button" aria-label="نمایش تصویر محصول ماهور">
-        <img src="assets/IMG-20261229-WA0004.jpg" alt="بطری‌های تونیک مو ماهور" width="1080" height="720" loading="lazy">
-      </button>
-      <button class="gallery-item" type="button" aria-label="نمایش تصویر محصول ماهور">
-        <img src="assets/IMG-20261229-WA0005.jpg" alt="تونیک مو ماهور در کنار جعبه" width="1080" height="829" loading="lazy">
-      </button>
-      <button class="gallery-item" type="button" aria-label="نمایش تصویر محصول ماهور">
-        <img src="assets/IMG-20261229-WA0006.jpg" alt="تصویر معرفی برند و محصول ماهور" width="987" height="1080" loading="lazy">
-      </button>
+
+    <main>
+      <section class="gallery-section" id="product-gallery" aria-label="گالری ماهور" data-i18n-aria="gallery">
+        <div class="gallery-intro">
+          <p class="eyebrow" data-i18n="brand">MAHOOR TONIC</p>
+          <h1 data-i18n="intro-title">ترکیبی از عصاره‌های گیاهی ارزشمند</h1>
+          <p class="intro-claim" data-i18n="intro-claim">تقویت‌کننده، محرک رشد و کاهش ریزش مو</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-tall" type="button" aria-label="نمایش تصویر تونیک مو ماهور" data-i18n-aria="open-image">
+            <img src="assets/IMG-20261229-WA0002.jpg" alt="تونیک مو ماهور در بسته‌بندی" width="1080" height="810" fetchpriority="high" data-i18n-alt="photo-1">
+          </button>
+          <button class="gallery-item" type="button" aria-label="نمایش تصویر تونیک مو ماهور" data-i18n-aria="open-image">
+            <img src="assets/IMG-20261229-WA0003.jpg" alt="نمای نزدیک از بطری تونیک مو ماهور" width="810" height="1080" fetchpriority="high" data-i18n-alt="photo-2">
+          </button>
+          <button class="gallery-item" type="button" aria-label="نمایش تصویر تونیک مو ماهور" data-i18n-aria="open-image">
+            <img src="assets/IMG-20261229-WA0004.jpg" alt="بطری‌های تونیک مو ماهور" width="1080" height="720" loading="lazy" data-i18n-alt="photo-3">
+          </button>
+          <button class="gallery-item" type="button" aria-label="نمایش تصویر تونیک مو ماهور" data-i18n-aria="open-image">
+            <img src="assets/IMG-20261229-WA0005.jpg" alt="تونیک مو ماهور در کنار جعبه" width="1080" height="829" loading="lazy" data-i18n-alt="photo-4">
+          </button>
+          <button class="gallery-item gallery-item-wide" type="button" aria-label="نمایش تصویر تونیک مو ماهور" data-i18n-aria="open-image">
+            <img src="assets/IMG-20261229-WA0006.jpg" alt="معرفی تصویری محصول و عصاره‌های گیاهی ماهور" width="987" height="1080" loading="lazy" data-i18n-alt="photo-5">
+          </button>
+        </div>
+      </section>
+
+      <section class="information-section" id="product-information">
+        <div class="information-image">
+          <img src="assets/IMG-20261229-WA0006.jpg" width="987" height="1080" alt="تصویر اصلی اطلاعات رسمی محصول ماهور" loading="lazy" data-i18n-alt="information-image">
+        </div>
+        <div class="information-content">
+          <p class="section-kicker" data-i18n="ingredients-kicker">عصاره‌های گیاهی</p>
+          <h2 data-i18n="ingredients-title">ترکیبی از عصاره‌های گیاهی ارزشمند</h2>
+          <p class="product-claim" data-i18n="product-claim">تقویت‌کننده، محرک رشد و کاهش ریزش مو</p>
+          <ul class="ingredient-list" aria-label="عصاره‌های گیاهی" data-i18n-aria="ingredients-list">
+            <li data-fa="عصاره چای سبز" data-en="Green tea extract">عصاره چای سبز</li>
+            <li data-fa="عصاره شلتوک برنج" data-en="Rice bran extract">عصاره شلتوک برنج</li>
+            <li data-fa="عصاره گل همیشه‌بهار" data-en="Calendula flower extract">عصاره گل همیشه‌بهار</li>
+            <li data-fa="عصاره برگ زیتون" data-en="Olive leaf extract">عصاره برگ زیتون</li>
+            <li data-fa="عصاره گل ختمی" data-en="Marshmallow flower extract">عصاره گل ختمی</li>
+            <li data-fa="عصاره گل محمدی" data-en="Damask rose flower extract">عصاره گل محمدی</li>
+            <li data-fa="عصاره میخک" data-en="Clove extract">عصاره میخک</li>
+            <li data-fa="عصاره گلرنگ" data-en="Safflower extract">عصاره گلرنگ</li>
+            <li data-fa="عصاره بذر شنبلیله" data-en="Fenugreek seed extract">عصاره بذر شنبلیله</li>
+            <li data-fa="عصاره زردچوبه" data-en="Turmeric extract">عصاره زردچوبه</li>
+            <li data-fa="عصاره ریشه زنجبیل" data-en="Ginger root extract">عصاره ریشه زنجبیل</li>
+          </ul>
+          <h3 class="features-title" data-i18n="features-title">ویژگی‌های محصول</h3>
+          <ul class="feature-list">
+            <li>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 33 9v9c0 9-5.5 15-13 19C12.5 33 7 27 7 18V9l13-5Z"/><path d="m13 20 5 5 10-11"/></svg>
+              <span data-i18n="feature-protect">محافظت از مو</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 34V7m0 0-9 9m9-9 9 9M9 34h22"/></svg>
+              <span data-i18n="feature-growth">افزایش رشد مو</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5C16 12 9 19 9 26a11 11 0 0 0 22 0c0-7-7-14-11-21Z"/><path d="M15 27a5 5 0 0 0 5 5"/></svg>
+              <span data-i18n="feature-nourish">تغذیه عمیق مو</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35V17m0 7c-8 0-11-5-11-12 7 0 11 3 11 10m0 3c8 0 11-5 11-12-7 0-11 3-11 10M20 17V7"/></svg>
+              <span data-i18n="feature-roots">تقویت ریشه مو</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="qr-section" aria-labelledby="qr-title">
+        <div>
+          <p class="section-kicker" data-i18n="qr-kicker">نشانی وب‌سایت</p>
+          <h2 id="qr-title" data-i18n="qr-title">ماهور، همراه شما</h2>
+          <p data-i18n="qr-instructions">برای بازکردن وب‌سایت، کد را با دوربین گوشی اسکن کنید.</p>
+          <a class="qr-download" href="assets/mahoor-website-qr.png" download data-i18n="qr-download">دریافت کد QR باکیفیت</a>
+        </div>
+        <a class="qr-view" href="assets/mahoor-website-qr.png" target="_blank" rel="noopener noreferrer" aria-label="مشاهده کد QR وب‌سایت" data-i18n-aria="qr-view">
+          <img src="assets/mahoor-website-qr.png" width="480" height="480" alt="کد QR نشانی رسمی وب‌سایت ماهور" loading="lazy" data-i18n-alt="qr-alt">
+        </a>
+      </section>
     </main>
-    <dialog class="lightbox" aria-label="نمایش تصویر محصول">
-      <button class="lightbox-close" type="button" aria-label="بستن تصویر">×</button>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#product-gallery" aria-label="ماهور تونیک، صفحه اصلی" data-i18n-aria="home-link">
+        <img src="assets/IMG-20261229-WA0001.jpg" width="997" height="996" alt="" loading="lazy">
+      </a>
+      <span data-i18n="footer">MAHOOR TONIC</span>
+    </footer>
+
+    <dialog class="lightbox" aria-label="نمایش تصویر محصول" data-i18n-aria="lightbox">
+      <button class="lightbox-close" type="button" aria-label="بستن تصویر" data-i18n-aria="close">×</button>
       <img class="lightbox-image" src="assets/IMG-20261229-WA0002.jpg" alt="">
     </dialog>
   </body>
