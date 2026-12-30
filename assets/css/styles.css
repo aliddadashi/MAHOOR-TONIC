@@ -55,7 +55,7 @@ button { cursor: pointer; }
   transition: opacity .8s ease;
 }
 .intro-pending .intro-screen img {
-  width: clamp(180px, 34vmin, 340px);
+  width: min(88vw, 88vh);
   height: auto;
 }
 .intro-pending .intro-screen.is-hiding { opacity: 0; }
